@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hello</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+</head>
+<body>
+  <section class="hero is-fullheight">
+    <div class="hero-body">
+      <div class="container has-text-centered">
+        <button id="press" type="button" class="button is-primary is-large">press me</button>
+        <p id="output" class="is-size-4 mt-5" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const button = document.getElementById("press");
+    const output = document.getElementById("output");
+
+    button.addEventListener("click", () => {
+      output.textContent = "Hello there, how may i help you";
+    });
+  </script>
+</body>
+</html>
